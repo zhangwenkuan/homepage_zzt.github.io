@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relative Object Pose</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.onload = function() {
+      var videos = document.getElementsByTagName('video');
+      for (var i = 0; i < videos.length; i++) {
+        videos[i].setAttribute('preload', 'auto');
+      }
+    }
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <!-- <link rel="icon" href="./static/images/favicon.svg"> -->
+
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Relative Object Pose</h1>
+          </div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+
+    <div class="video-wrapper">
+      <video id="teaser" autoplay muted loop playsinline>
+        <source src="./static/videos/video1.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <!-- Abstract. -->
+    <div class="columns is-centered has-text-centered section-title">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <div class="content has-text-justified paper-text">
+            <p>
+              Relative Object Pose
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+
+    <div class="hero-body">
+      <div class="image-container">
+        <img src="./static/images/img1.png" alt="CMPose & CMPose">
+      </div>
+      <div class="content has-text-justified fig_1-text">
+        <p>
+          <b>Overview of the proposed method. </b> Relative Object Pose
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<style>
+  .video-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .video-table td {
+    padding: 10px;
+    text-align: center !important; 
+    vertical-align: middle; /* 垂直居中 */
+    border: 1px solid gray;
+    
+  }
+  .video-table video {
+    /* width: 100%;
+    height: auto; */
+    height: 300px;
+    width: auto;
+  }
+  .label-ours {
+    color: lime; /* 预定义的鲜艳绿色 */
+    font-size: 12px;
+    font-weight: bold;
+  
+  }
+
+  .label-gt {
+    color: blue;
+    font-size: 12px;
+    font-weight: bold;
+  }
+  a[href="https://rgbinhandscanning.github.io/"],
+  a[href="https://www.magicleap.com/magic-leap-2"] {
+    text-decoration: underline;
+  }
+</style>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <div class="columns is-centered has-text-centered section-title">
+        <div class="column is-four-fifths">
+          <h2>Comparison with Previous SOTA</h2>
+        </div>
+      </div>
+
+      <div class="tab1">
+        <p>
+        Relative Object Pose
+        </p>
+      </div>
+
+      <div class="image-container">
+        <img src="./static/images/tab1.png" alt="effect of CMPose" style="width: 80%; display: block; margin: 0 auto;">
+      </div>
+
+      <div class="content has-text-justified video2-text">
+        <p>
+          Relative Object Pose
+        </p>
+      </div>
+
+      <div class="hero-body">
+        <video id="teaser" autoplay muted loop playsinline height="100%">
+          <source src="./static/videos/video2.mp4" type="video/mp4">
+        </video>
+      </div>
+
+
+
+
+    </div>
+  </div>
+</section>
+
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+     <div class="columns is-centered has-text-centered section-title">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Visual visualization</h2>
+        </div>
+      </div>
+
+      <div class="fig_3-centered">
+        <p>
+          Relative Object Pose
+        </p>
+      </div>
+
+      <div class="image-container">
+        <img src="./static/images/img2.png" alt="effect of CMPose" style="width: 90%; display: block; margin: 0 auto;">
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+     <div class="columns is-centered has-text-centered section-title">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Application to 3D Reconstruction</h2>
+        </div>
+      </div>
+
+      <div class="tab2_fig3_fig4">
+        <p>
+          Relative Object Pose
+
+        </p>
+      </div>
+
+      <div class="image-container">
+        <img src="./static/images/tab2.png" alt="effect of CMPose" style="width: 80%; display: block; margin: 0 auto;">
+      </div>
+
+      <div class="tab2_fig3_fig4">
+        <p>
+          Relative Object Pose
+        </p>
+      </div>
+
+      <div class="image-container">
+        <img src="./static/images/img3.png" alt="effect of CMPose" style="width: 80%; display: block; margin: 0 auto;">
+      </div>
+
+      <div class="tab2_fig3_fig4">
+        <p>
+          Relative Object Pose
+
+        </p>
+      </div>
+
+      <div class="image-container">
+        <img src="./static/images/img4.png" alt="effect of CMPose" style="width: 80%; display: block; margin: 0 auto;">
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <div class="Citation-text">
+        <p>
+          Citation
+        </p>
+    </div>
+
+    <div class="content has-text-justified fig_1-text">
+        <p>
+          If you find this work useful in your research, please consider citing:
+        </p>
+    </div>
+
+</code></pre>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+    The webpage is adapted from  <a
+    href="https://github.com/SCFlow2/SCFlow2.github.io">here</a>.
+  </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
